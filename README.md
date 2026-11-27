@@ -1,231 +1,123 @@
-<!-- =========================================================
-  Alexandre Wayss — GitHub Profile README
-  Style: Apple-inspired futuristic / dark / red accent
-========================================================= -->
-
 <div align="center">
 
-<img src="./assets/banner.gif" width="100%" alt="Banner animado de Alexandre Wayss" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&section=header&color=0:0D1117,55:2A0909,100:FF453A&text=Alexandre%20Wayss&fontColor=FFFFFF&fontSize=56&fontAlignY=36&desc=Desenvolvedor%20%C2%B7%20Web%2C%20macOS%20e%20Android&descAlignY=58&descSize=18" width="100%" alt="Alexandre Wayss — Desenvolvedor Web, macOS e Android" />
 
-<br/>
+**Estudante de Ciência da Computação na UNIJUÍ · Técnico em Informática para Internet (CTISM/UFSM)**
 
-<img
-  src="https://readme-typing-svg.demolab.com?font=SF+Mono&weight=500&size=24&duration=2800&pause=900&color=FF453A&center=true&vCenter=true&width=900&lines=Alexandre+Wayss;Estudante+de+Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o;Desenvolvedor+React;Estudando+Java%2C+AWS%2C+Cloud+e+SRE"
-  alt="Alexandre Wayss — desenvolvedor React, estudando Java, AWS, Cloud e Infraestrutura e SRE"
-/>
+Construo produtos completos: apps nativos para Mac e Android, aplicações web em React e integrações com APIs.
 
-<br/>
-
-<a href="https://github.com/alexandre-wayss">
-  <img src="https://img.shields.io/badge/GitHub-alexandre--wayss-111111?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
-<a href="https://www.linkedin.com/in/alexandre-wayss-181330266/">
-  <img src="https://img.shields.io/badge/LinkedIn-Conecte--se-111111?style=for-the-badge&logo=linkedin&logoColor=FF453A" alt="LinkedIn" />
-</a>
+<a href="https://www.linkedin.com/in/alexandre-wayss-181330266/"><img src="https://img.shields.io/badge/LinkedIn-Alexandre%20Wayss-111111?style=for-the-badge&logo=linkedin&logoColor=FF453A" alt="LinkedIn" /></a>
+<img src="https://img.shields.io/badge/Aberto%20a-est%C3%A1gio-111111?style=for-the-badge&logo=rocket&logoColor=FF453A" alt="Aberto a estágio" />
 
 </div>
-
-<br/>
 
 ---
 
 ## Sobre mim
 
-```java
-class Desenvolvedor {
-    String nome = "Alexandre Wayss";
-    String formacao = "Ciência da Computação — UNIJUÍ";
+Estou no 6º semestre de Ciência da Computação e busco uma oportunidade de **estágio em desenvolvimento**. Gosto de levar um projeto da ideia até a entrega: interface, regras de negócio, testes, empacotamento e documentação.
 
-    String atuacao = "Desenvolvedor React";
-    String[] estudos = { "Java", "Linux", "AWS", "Cloud e Infraestrutura", "SRE" };
-
-    String oportunidade = "Estágio ou Desenvolvimento Júnior";
-}
-```
-
-Sou **desenvolvedor React**, estudante de **Ciência da Computação na UNIJUÍ** e técnico em **Informática para Internet pelo CTISM**. Desenvolvo aplicações web com React, JavaScript e TypeScript, com atenção à organização do código, à experiência de uso e à integração com APIs.
-
-Minha jornada combina **projetos pessoais e acadêmicos, prática e estudos documentados**. Também desenvolvo aplicações desktop e estou estudando **Java, AWS, Cloud e Infraestrutura e SRE**, aprofundando esses conhecimentos de forma gradual.
-
-Meu objetivo é ampliar minha atuação com **backend Java, infraestrutura em nuvem e confiabilidade de sistemas**, seguindo as etapas do meu [engineering-roadmap](https://github.com/alexandre-wayss/engineering-roadmap).
-
----
-
-## Tecnologias na prática
-
-<div align="center">
-
-### Linguagens
-
-<img src="https://skillicons.dev/icons?i=java,js,ts,swift,cpp&theme=dark" alt="Java, JavaScript, TypeScript, Swift e C++" />
-
-<br/><br/>
-
-### Web e desktop
-
-<img src="https://skillicons.dev/icons?i=react,vite,electron,supabase&theme=dark" alt="React, Vite, Electron e Supabase" />
-
-</div>
-
-<br/>
-
-- **React, JavaScript e TypeScript:** desenvolvimento de aplicações web, como Appetit e masterStudy.
-- **Java em estudo:** prática de fundamentos, com operadores, condicionais, repetição e métodos.
-- **Electron e Supabase:** aplicação desktop e integração de dados no masterStudy.
-- **Swift e SwiftUI:** desenvolvimento nativo para macOS no Brisa e MasterSync.
-- **C++ / Arduino:** projeto acadêmico com ESP32, DHT22 e LoRaWAN.
-
-Estas tecnologias fazem parte dos meus projetos em **diferentes níveis de aprofundamento**.
-
----
-
-## Ferramentas de desenvolvimento
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=git,github,idea&theme=dark" alt="Git, GitHub e IntelliJ IDEA" />
-
-</div>
-
-<br/>
-
-Uso **Git e GitHub** para versionar projetos e acompanhar os estudos, e **IntelliJ IDEA** na prática com Java.
-
----
-
-## Formação
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Ciência da Computação</h3>
-      <p><strong>UNIJUÍ</strong></p>
-      <p>Graduação em andamento.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Informática para Internet</h3>
-      <p><strong>CTISM</strong></p>
-      <p>Formação técnica concluída entre 2021 e 2023.</p>
-    </td>
-  </tr>
-</table>
-
----
-
-## Foco atual
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/React-Desenvolvimento-111111?style=for-the-badge&logo=react&logoColor=FF453A" alt="React — desenvolvimento" />
-<img src="https://img.shields.io/badge/Java-Em%20Estudo-111111?style=for-the-badge&logo=openjdk&logoColor=FF453A" alt="Java — em estudo" />
-<img src="https://img.shields.io/badge/Linux-Em%20Estudo-111111?style=for-the-badge&logo=linux&logoColor=FF453A" alt="Linux — em estudo" />
-
-</div>
-
-<br/>
-
-- Desenvolver e aprimorar **aplicações com React**, praticando componentes reutilizáveis, gerenciamento de estado e integração com APIs.
-- Consolidar os **fundamentos de Java** e avançar em arrays e strings.
-- Construir uma **aplicação de terminal integradora** antes de seguir para orientação a objetos.
-- Estudar **Linux** como base para backend e infraestrutura.
-- Estudar **AWS, Cloud e Infraestrutura e SRE**, seguindo uma trilha gradual de fundamentos e aplicação prática.
-- Registrar anotações, exercícios e evolução no **roadmap de estudos**.
-- Preparar-me para oportunidades de **estágio e desenvolvimento júnior**, com foco em React e evolução em backend Java.
-
+Hoje mantenho apps que outras pessoas podem baixar e usar, com releases no GitHub, testes automatizados e READMEs com telas reais. Meus projetos vão do **React no navegador** ao **Swift no macOS** e ao **Kotlin no Android**, e estou aprofundando **Java, backend e cloud**.
 
 ---
 
 ## Projetos em destaque
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/so-fmcs/appetit">Appetit</a></h3>
-      <p>Projeto acadêmico em grupo de um bistrô francês fictício, com cardápio, carrinho, checkout e acompanhamento de pedidos integrado a uma API.</p>
-      <p><sub>React · JavaScript · Vite · Tailwind CSS · Integração com API</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/alexandre-wayss/engineering-roadmap">Engineering Roadmap</a></h3>
-      <p>Minha trilha de engenharia de software, backend, Cloud e SRE, com anotações e links para exercícios.</p>
-      <p><sub>Estudos · Planejamento · Evolução</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/masterCorehub/masterStudy">masterStudy</a></h3>
-      <p>Aplicação web e desktop para organizar disciplinas, tarefas, livros, notas e revisões, com ferramentas de estudo com IA.</p>
-      <p><sub>React · Vite · Electron · Supabase</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/masterCorehub/brisa">Brisa</a></h3>
-      <p>Aplicação nativa para macOS com sons ambientes, Pomodoro, rotinas e controles na barra de menus.</p>
-      <p><sub>Swift · SwiftUI · macOS</sub></p>
-    </td>
-  </tr>
-</table>
+### [masterSync](https://github.com/masterCorehub/masterSync) — seu Android dentro do Mac
+
+<a href="https://github.com/masterCorehub/masterSync"><img src="https://raw.githubusercontent.com/masterCorehub/masterSync/HEAD/docs/media/tour-escuro.gif" width="100%" alt="Telas do masterSync: visão geral, SMS, fotos, arquivos e apps" /></a>
+
+Dois apps nativos, um para macOS e outro para Android, que conversam direto pela rede local, **sem nuvem e sem servidor**. No Mac aparecem as notificações, os SMS, as fotos, os arquivos, a área de transferência e até a tela do celular, que pode ser controlada com mouse e teclado.
+
+- Conexão criptografada com **pareamento por QR code e certificado fixado**
+- Códigos 2FA copiados no Mac e apagados da área de transferência depois de 2 minutos
+- Controle do celular por ADB sem fio e scrcpy; apps do Android viram apps do Mac
+- Releases automáticos (`.dmg` e `.apk`) a cada atualização da `main`, com testes nos dois lados
+
+<sub>**Swift · SwiftUI · AppKit · Kotlin · Jetpack Compose · Material 3 · ADB**</sub> &nbsp;·&nbsp; [Código](https://github.com/masterCorehub/masterSync) · [Site](https://mastersync-site.vercel.app) · [Baixar](https://github.com/masterCorehub/masterSync/releases/latest)
+
+<br/>
+
+### [Brisa](https://github.com/masterCorehub/brisa) — foco, descanso e sono no macOS
+
+<a href="https://github.com/masterCorehub/brisa"><img src="https://raw.githubusercontent.com/masterCorehub/brisa/HEAD/Brisa/Assets/screenshots/brisa-main.png" width="100%" alt="Tela principal do Brisa com a biblioteca de sons ambientes" /></a>
+
+App nativo para Mac que mistura sons ambientes, um timer Pomodoro com tela de pausa e rotinas automáticas, tudo controlável pela barra de menus. Roda localmente, sem conta, anúncios ou rastreamento.
+
+- Ruídos coloridos e tons binaurais **gerados em tempo real**, além de gravações reais de chuva, floresta e café
+- **Modos** que abrem os apps certos, reposicionam as janelas e escondem distrações em um clique
+- Integração com **Atalhos, Siri, Spotlight**, filtros de Foco, teclas de mídia e widgets de mesa
+- Testes de compartilhamento de mixes, agendamento de rotinas e síntese de som; distribuído em `.dmg`
+
+<sub>**Swift · SwiftUI · AVFoundation · App Intents · macOS**</sub> &nbsp;·&nbsp; [Código](https://github.com/masterCorehub/brisa) · [Baixar](https://github.com/masterCorehub/brisa/releases/latest)
+
+<br/>
+
+### [masterStudy](https://github.com/masterCorehub/masterStudy) — organização de estudos com IA local
+
+<a href="https://github.com/masterCorehub/masterStudy"><img src="https://raw.githubusercontent.com/masterCorehub/masterStudy/HEAD/branding/demo.gif" width="100%" alt="Demonstração do masterStudy: criar e concluir tarefa, navegar por disciplinas e abrir a biblioteca" /></a>
+
+Aplicação web e desktop que reúne disciplinas, tarefas, livros, notas e revisões. Funciona offline por padrão, com sincronização opcional na nuvem e ferramentas de estudo com IA rodando no próprio computador.
+
+- **IA local com Ollama**: flashcards, questões de prática, guias de estudo e mapas mentais a partir do material da aula
+- Leitor de PDF/EPUB com destaques, notas com links entre ideias e revisão com repetição espaçada
+- Atalhos globais no desktop para nota rápida, tradução e **OCR de uma área da tela**
+- Sincronização opcional com Supabase, backup em JSON e testes end-to-end com Playwright
+
+<sub>**React · JavaScript · Vite · Electron · Supabase · Ollama · Playwright**</sub> &nbsp;·&nbsp; [Código](https://github.com/masterCorehub/masterStudy) · [Abrir o app](https://master-study-three.vercel.app/)
+
+<br/>
+
+### [Appetit](https://github.com/so-fmcs/appetit) — cardápio e pedidos online de um bistrô
+
+<a href="https://github.com/so-fmcs/appetit"><img src="https://raw.githubusercontent.com/so-fmcs/appetit/HEAD/screenshots/home-desktop.png" width="100%" alt="Home do Appetit com a fachada de bistrô francês e o carrossel de pratos" /></a>
+
+Projeto acadêmico em equipe de um bistrô francês fictício: o cliente navega pelo cardápio, monta o carrinho, faz o pedido e acompanha o preparo em tempo real.
+
+- **Minha parte:** integração do checkout e do acompanhamento do pedido com a API REST em Spring Boot, e o histórico de pedidos salvo no navegador
+- Status do pedido consultado a cada 5 segundos, com linha do tempo das etapas
+- **100 de acessibilidade no Lighthouse**, no desktop e no celular
+- Trabalho em grupo com branches, commits semânticos, Pull Requests e resolução de conflitos
+
+<sub>**React · JavaScript · Vite · Tailwind CSS · React Router · Spring Boot**</sub> &nbsp;·&nbsp; [Código](https://github.com/so-fmcs/appetit) · [Site no ar](https://appetit-liard.vercel.app)
 
 ---
 
-## Próximas etapas — Backend, Cloud e SRE
+## Tecnologias
 
-Os próximos passos do meu [roadmap](https://github.com/alexandre-wayss/engineering-roadmap) são **objetivos de estudo e aplicação futura**:
+<div align="center">
 
-| Etapa | Direção de aprendizado |
+<img src="https://skillicons.dev/icons?i=react,js,ts,vite,tailwind,electron,supabase&theme=dark" alt="React, JavaScript, TypeScript, Vite, Tailwind CSS, Electron e Supabase" />
+<br/>
+<img src="https://skillicons.dev/icons?i=swift,kotlin,androidstudio,java,spring,git,github&theme=dark" alt="Swift, Kotlin, Android Studio, Java, Spring, Git e GitHub" />
+
+</div>
+
+| Área | Na prática |
 | --- | --- |
-| Java | Orientação a objetos, collections, exceções, Maven e JUnit |
-| Backend | Redes, APIs com Spring Boot e persistência com PostgreSQL |
-| Cloud e infraestrutura | Docker, AWS, Terraform e CI/CD |
-| Confiabilidade | Python para automação, observabilidade, SRE e Kubernetes |
-
-Quero transformar esse aprendizado em **aplicações documentadas, testes e, conforme avançar, implantação e monitoramento em nuvem**.
-
----
-
-## GitHub Analytics
-
-<div align="center">
-
-<img
-  height="180"
-  src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=alexandre-wayss&theme=github_dark"
-  alt="Estatísticas do GitHub"
-/>
-<img
-  height="180"
-  src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=alexandre-wayss&theme=github_dark"
-  alt="Linguagens presentes nos repositórios"
-/>
-
-</div>
-
-<br/>
+| **Web** | React, JavaScript, TypeScript, Vite, Tailwind CSS, integração com APIs REST |
+| **Desktop e mobile** | Swift e SwiftUI (macOS), Kotlin e Jetpack Compose (Android), Electron |
+| **Dados e backend** | Supabase, Spring Boot, SQLite |
+| **Qualidade e entrega** | Playwright, testes unitários, GitHub Actions, releases, Vercel |
+| **Estudando agora** | Java a fundo, Linux, Docker, AWS e SRE ([roadmap](https://github.com/alexandre-wayss/engineering-roadmap)) |
 
 ---
 
-## Vamos conversar
+## Formação
 
-<div align="center">
-
-<a href="https://www.linkedin.com/in/alexandre-wayss-181330266/">
-  <img src="https://img.shields.io/badge/LinkedIn-Alexandre%20Wayss-111111?style=for-the-badge&logo=linkedin&logoColor=FF453A" alt="LinkedIn de Alexandre Wayss" />
-</a>
-<a href="https://github.com/alexandre-wayss">
-  <img src="https://img.shields.io/badge/GitHub-alexandre--wayss-111111?style=for-the-badge&logo=github&logoColor=FF453A" alt="GitHub de Alexandre Wayss" />
-</a>
-
-<br/><br/>
-
-<sub>Buscando uma oportunidade de estágio ou desenvolvimento júnior com foco em React, enquanto aprofundo meus estudos em Java, AWS, Cloud e Infraestrutura e SRE.</sub>
-
-</div>
-
-<br/>
+| | |
+| --- | --- |
+| **Ciência da Computação** · UNIJUÍ | 2024 – em andamento (6º semestre) |
+| **Técnico em Informática para Internet** · CTISM/UFSM | 2021 – 2023 |
 
 ---
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:0D1117,50:2A0909,100:FF453A" width="100%" alt="Rodapé em tons de vermelho" />
+**Vamos conversar?** Estou aberto a oportunidades de estágio em desenvolvimento.
 
+<a href="https://www.linkedin.com/in/alexandre-wayss-181330266/"><img src="https://img.shields.io/badge/Fale%20comigo%20no-LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=FF453A" alt="Fale comigo no LinkedIn" /></a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:0D1117,50:2A0909,100:FF453A" width="100%" alt="" />
 
 </div>
