@@ -6,7 +6,7 @@
 
 Construo produtos completos: apps nativos para Mac e Android, aplicações web em React e integrações com APIs.
 
-<a href="https://www.linkedin.com/in/alexandre-wayss-181330266/"><img src="https://img.shields.io/badge/LinkedIn-Alexandre%20Wayss-111111?style=for-the-badge&logo=linkedin&logoColor=FF453A" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/alexandre-wayss/"><img src="https://img.shields.io/badge/LinkedIn-Alexandre%20Wayss-111111?style=for-the-badge&logo=linkedin&logoColor=FF453A" alt="LinkedIn" /></a>
 <img src="https://img.shields.io/badge/Aberto%20a-est%C3%A1gio-111111?style=for-the-badge&logo=rocket&logoColor=FF453A" alt="Aberto a estágio" />
 
 </div>
@@ -116,7 +116,7 @@ Projeto acadêmico em equipe de um bistrô francês fictício: o cliente navega 
 
 **Vamos conversar?** Estou aberto a oportunidades de estágio em desenvolvimento.
 
-<a href="https://www.linkedin.com/in/alexandre-wayss-181330266/"><img src="https://img.shields.io/badge/Fale%20comigo%20no-LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=FF453A" alt="Fale comigo no LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/alexandre-wayss/"><img src="https://img.shields.io/badge/Fale%20comigo%20no-LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=FF453A" alt="Fale comigo no LinkedIn" /></a>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:0D1117,50:2A0909,100:FF453A" width="100%" alt="" />
 
