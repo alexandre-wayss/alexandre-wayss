@@ -108,8 +108,8 @@ Projeto acadêmico em equipe de um bistrô francês fictício: o cliente navega 
 
 | | |
 | --- | --- |
-| **Ciência da Computação** · UNIJUÍ | 2024 – em andamento (6º semestre) |
-| **Técnico em Informática para Internet** · CTISM/UFSM | 2021 – 2023 |
+| **Ciência da Computação** · UNIJUÍ | 2023 – em andamento (6º semestre) |
+| **Técnico em Informática para Internet** · CTISM/UFSM | 2020 – 2023 |
 
 ---
 
