@@ -72,7 +72,7 @@ Meu objetivo é ampliar minha atuação com **backend Java, infraestrutura em nu
 - **React, JavaScript e TypeScript:** desenvolvimento de aplicações web, como Appetit e masterStudy.
 - **Java em estudo:** prática de fundamentos, com operadores, condicionais, repetição e métodos.
 - **Electron e Supabase:** aplicação desktop e integração de dados no masterStudy.
-- **Swift e SwiftUI:** desenvolvimento nativo para macOS no Brisa.
+- **Swift e SwiftUI:** desenvolvimento nativo para macOS no Brisa e MasterSync.
 - **C++ / Arduino:** projeto acadêmico com ESP32, DHT22 e LoRaWAN.
 
 Estas tecnologias fazem parte dos meus projetos em **diferentes níveis de aprofundamento**.
@@ -132,7 +132,6 @@ Uso **Git e GitHub** para versionar projetos e acompanhar os estudos, e **Intell
 - Registrar anotações, exercícios e evolução no **roadmap de estudos**.
 - Preparar-me para oportunidades de **estágio e desenvolvimento júnior**, com foco em React e evolução em backend Java.
 
-**Como estudo:** estudar → praticar → implementar → documentar → revisar.
 
 ---
 
@@ -228,6 +227,5 @@ Quero transformar esse aprendizado em **aplicações documentadas, testes e, con
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:0D1117,50:2A0909,100:FF453A" width="100%" alt="Rodapé em tons de vermelho" />
 
-<sub>Aprendizado contínuo. Projetos na prática. Evolução documentada.</sub>
 
 </div>
