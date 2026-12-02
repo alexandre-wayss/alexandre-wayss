@@ -1,125 +1,236 @@
+<!-- =========================================================
+  Alexandre Wayss — GitHub Profile README
+  Style: Apple-inspired futuristic / dark / red accent
+========================================================= -->
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&section=header&color=0:0D1117,55:2A0909,100:FF453A&text=Alexandre%20Wayss&fontColor=FFFFFF&fontSize=56&fontAlignY=36&desc=Desenvolvedor%20%C2%B7%20Web%2C%20macOS%20e%20Android&descAlignY=58&descSize=18" width="100%" alt="Alexandre Wayss — Desenvolvedor Web, macOS e Android" />
+<img src="./assets/banner.gif" width="100%" alt="Alexandre Wayss animated banner" />
 
-**Estudante de Ciência da Computação na UNIJUÍ · Técnico em Informática para Internet (CTISM/UFSM)**
+<br/>
 
-Construo produtos completos: apps nativos para Mac e Android, aplicações web em React e integrações com APIs.
+<img
+  src="https://readme-typing-svg.demolab.com?font=SF+Mono&weight=500&size=24&duration=2800&pause=900&color=FF453A&center=true&vCenter=true&width=900&lines=Alexandre+Wayss;Software+Developer;Computer+Science+Student;Kotlin+Developer;Currently+learning+Swift"
+  alt="Typing animation"
+/>
 
-<a href="https://alexandre-wayss.vercel.app"><img src="https://img.shields.io/badge/Portf%C3%B3lio-alexandre--wayss.vercel.app-111111?style=for-the-badge&logo=vercel&logoColor=FF453A" alt="Portfólio" /></a>
-<a href="https://www.linkedin.com/in/alexandre-wayss/"><img src="https://img.shields.io/badge/LinkedIn-Alexandre%20Wayss-111111?style=for-the-badge&logo=linkedin&logoColor=FF453A" alt="LinkedIn" /></a>
-<img src="https://img.shields.io/badge/Aberto%20a-est%C3%A1gio-111111?style=for-the-badge&logo=rocket&logoColor=FF453A" alt="Aberto a estágio" />
+<br/>
+
+<a href="https://github.com/alexandre-wayss">
+  <img src="https://img.shields.io/badge/GitHub-alexandre--wayss-111111?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+
+<a href="https://www.linkedin.com/in/alexandre-wayss-181330266/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-111111?style=for-the-badge&logo=linkedin&logoColor=FF453A" alt="LinkedIn" />
+</a>
+
+</div>
+
+<br/>
+
+---
+
+## About Me
+
+```swift
+struct Developer {
+    let name = "Alexandre Wayss"
+    let role = "Software Developer"
+
+    let education = [
+        "Computer Science — UNIJUÍ, 5th semester",
+        "Internet Computing Technician — CTISM, 2021–2023"
+    ]
+
+    let focus = [
+        "Kotlin",
+        "Software Development",
+        "Backend Development",
+        "Mobile Development"
+    ]
+
+    let currentlyLearning = [
+        "Swift"
+    ]
+
+    let goal = "Internship or Junior Software Developer opportunity"
+}
+```
+
+I am a Computer Science student focused on building a strong foundation in software development and modern engineering practices.
+
+My current technical focus is **Kotlin**, while I am also expanding my knowledge into **Swift** and the Apple development ecosystem.
+
+I enjoy learning how software is structured beyond the interface — from application logic and databases to tooling, development workflows, and maintainable code.
+
+---
+
+## Tech Stack
+
+<div align="center">
+
+### Languages
+
+<img src="https://skillicons.dev/icons?i=kotlin,swift&theme=dark" alt="Kotlin and Swift" />
+
+<br/><br/>
+
+### Database
+
+<img src="https://skillicons.dev/icons?i=postgres&theme=dark" alt="PostgreSQL" />
 
 </div>
 
 ---
 
-## Sobre mim
-
-Estou no 6º semestre de Ciência da Computação e busco uma oportunidade de **estágio em desenvolvimento**. Gosto de levar um projeto da ideia até a entrega: interface, regras de negócio, testes, empacotamento e documentação.
-
-Hoje mantenho apps que outras pessoas podem baixar e usar, com releases no GitHub, testes automatizados e READMEs com telas reais. Meus projetos vão do **React no navegador** ao **Swift no macOS** e ao **Kotlin no Android**, e estou aprofundando **Java, backend e cloud**.
-
----
-
-## Projetos em destaque
-
-### [masterSync](https://github.com/masterCorehub/masterSync) — seu Android dentro do Mac
-
-<a href="https://github.com/masterCorehub/masterSync"><img src="https://raw.githubusercontent.com/masterCorehub/masterSync/HEAD/docs/media/tour-escuro.gif" width="100%" alt="Telas do masterSync: visão geral, SMS, fotos, arquivos e apps" /></a>
-
-Dois apps nativos, um para macOS e outro para Android, que conversam direto pela rede local, **sem nuvem e sem servidor**. No Mac aparecem as notificações, os SMS, as fotos, os arquivos, a área de transferência e até a tela do celular, que pode ser controlada com mouse e teclado.
-
-- Conexão criptografada com **pareamento por QR code e certificado fixado**
-- Códigos 2FA copiados no Mac e apagados da área de transferência depois de 2 minutos
-- Controle do celular por ADB sem fio e scrcpy; apps do Android viram apps do Mac
-- Releases automáticos (`.dmg` e `.apk`) a cada atualização da `main`, com testes nos dois lados
-
-<sub>**Swift · SwiftUI · AppKit · Kotlin · Jetpack Compose · Material 3 · ADB**</sub> &nbsp;·&nbsp; [Código](https://github.com/masterCorehub/masterSync) · [Site](https://mastersync-site.vercel.app) · [Baixar](https://github.com/masterCorehub/masterSync/releases/latest)
-
-<br/>
-
-### [Brisa](https://github.com/masterCorehub/brisa) — foco, descanso e sono no macOS
-
-<a href="https://github.com/masterCorehub/brisa"><img src="https://raw.githubusercontent.com/masterCorehub/brisa/HEAD/Brisa/Assets/screenshots/brisa-main.png" width="100%" alt="Tela principal do Brisa com a biblioteca de sons ambientes" /></a>
-
-App nativo para Mac que mistura sons ambientes, um timer Pomodoro com tela de pausa e rotinas automáticas, tudo controlável pela barra de menus. Roda localmente, sem conta, anúncios ou rastreamento.
-
-- Ruídos coloridos e tons binaurais **gerados em tempo real**, além de gravações reais de chuva, floresta e café
-- **Modos** que abrem os apps certos, reposicionam as janelas e escondem distrações em um clique
-- Integração com **Atalhos, Siri, Spotlight**, filtros de Foco, teclas de mídia e widgets de mesa
-- Testes de compartilhamento de mixes, agendamento de rotinas e síntese de som; distribuído em `.dmg`
-
-<sub>**Swift · SwiftUI · AVFoundation · App Intents · macOS**</sub> &nbsp;·&nbsp; [Código](https://github.com/masterCorehub/brisa) · [Baixar](https://github.com/masterCorehub/brisa/releases/latest)
-
-<br/>
-
-### [masterStudy](https://github.com/masterCorehub/masterStudy) — organização de estudos com IA local
-
-<a href="https://github.com/masterCorehub/masterStudy"><img src="https://raw.githubusercontent.com/masterCorehub/masterStudy/HEAD/branding/demo.gif" width="100%" alt="Demonstração do masterStudy: criar e concluir tarefa, navegar por disciplinas e abrir a biblioteca" /></a>
-
-Aplicação web e desktop que reúne disciplinas, tarefas, livros, notas e revisões. Funciona offline por padrão, com sincronização opcional na nuvem e ferramentas de estudo com IA rodando no próprio computador.
-
-- **IA local com Ollama**: flashcards, questões de prática, guias de estudo e mapas mentais a partir do material da aula
-- Leitor de PDF/EPUB com destaques, notas com links entre ideias e revisão com repetição espaçada
-- Atalhos globais no desktop para nota rápida, tradução e **OCR de uma área da tela**
-- Sincronização opcional com Supabase, backup em JSON e testes end-to-end com Playwright
-
-<sub>**React · JavaScript · Vite · Electron · Supabase · Ollama · Playwright**</sub> &nbsp;·&nbsp; [Código](https://github.com/masterCorehub/masterStudy) · [Abrir o app](https://master-study-three.vercel.app/)
-
-<br/>
-
-### [Appetit](https://github.com/so-fmcs/appetit) — cardápio e pedidos online de um bistrô
-
-<a href="https://github.com/so-fmcs/appetit"><img src="https://raw.githubusercontent.com/so-fmcs/appetit/HEAD/screenshots/home-desktop.png" width="100%" alt="Home do Appetit com a fachada de bistrô francês e o carrossel de pratos" /></a>
-
-Projeto acadêmico em equipe de um bistrô francês fictício: o cliente navega pelo cardápio, monta o carrinho, faz o pedido e acompanha o preparo em tempo real.
-
-- **Minha parte:** integração do checkout e do acompanhamento do pedido com a API REST em Spring Boot, e o histórico de pedidos salvo no navegador
-- Status do pedido consultado a cada 5 segundos, com linha do tempo das etapas
-- **100 de acessibilidade no Lighthouse**, no desktop e no celular
-- Trabalho em grupo com branches, commits semânticos, Pull Requests e resolução de conflitos
-
-<sub>**React · JavaScript · Vite · Tailwind CSS · React Router · Spring Boot**</sub> &nbsp;·&nbsp; [Código](https://github.com/so-fmcs/appetit) · [Site no ar](https://appetit-liard.vercel.app)
-
----
-
-## Tecnologias
+## Development Tools
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=react,js,ts,vite,tailwind,electron,supabase&theme=dark" alt="React, JavaScript, TypeScript, Vite, Tailwind CSS, Electron e Supabase" />
-<br/>
-<img src="https://skillicons.dev/icons?i=swift,kotlin,androidstudio,java,spring,git,github&theme=dark" alt="Swift, Kotlin, Android Studio, Java, Spring, Git e GitHub" />
+<img src="https://skillicons.dev/icons?i=git,docker,postman,idea&theme=dark" alt="Git, Docker, Postman and IntelliJ IDEA" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Zed-111111?style=for-the-badge&logo=zedindustries&logoColor=FF453A" alt="Zed" />
+<img src="https://img.shields.io/badge/Claude_Code-111111?style=for-the-badge&logo=anthropic&logoColor=FF453A" alt="Claude Code" />
+<img src="https://img.shields.io/badge/OpenAI_Codex-111111?style=for-the-badge&logo=openai&logoColor=FF453A" alt="OpenAI Codex" />
 
 </div>
 
-| Área | Na prática |
-| --- | --- |
-| **Web** | React, JavaScript, TypeScript, Vite, Tailwind CSS, integração com APIs REST |
-| **Desktop e mobile** | Swift e SwiftUI (macOS), Kotlin e Jetpack Compose (Android), Electron |
-| **Dados e backend** | Supabase, Spring Boot, SQLite |
-| **Qualidade e entrega** | Playwright, testes unitários, GitHub Actions, releases, Vercel |
-| **Estudando agora** | Java a fundo, Linux, Docker, AWS e SRE ([roadmap](https://github.com/alexandre-wayss/engineering-roadmap)) |
+---
+
+## Featured Project
+
+<div align="center">
+
+### Brisa
+
+**A native macOS app for focus, rest and sleep.** Ambient soundscapes, a Pomodoro timer with a break screen, routines that run at set times and modes that set up your whole workspace in one click. Built with Swift and SwiftUI, running locally with no account and no tracking.
+
+<img src="https://img.shields.io/badge/Swift-111111?style=for-the-badge&logo=swift&logoColor=FF453A" alt="Swift" />
+<img src="https://img.shields.io/badge/SwiftUI-111111?style=for-the-badge&logo=swift&logoColor=FF453A" alt="SwiftUI" />
+<img src="https://img.shields.io/badge/macOS_14+-111111?style=for-the-badge&logo=apple&logoColor=FF453A" alt="macOS 14 or later" />
+
+<br/><br/>
+
+<img src="./assets/brisa/brisa-main.png" width="85%" alt="Brisa main window in the monochrome Mono theme" />
+
+<br/><br/>
+
+<table>
+  <tr>
+    <td width="50%"><img src="./assets/brisa/brisa-routines.png" alt="Brisa Routines" /></td>
+    <td width="50%"><img src="./assets/brisa/brisa-modes.png" alt="Brisa Modes" /></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Routines: things Brisa does at set times</sub></td>
+    <td align="center"><sub>Modes: a workspace in one click</sub></td>
+  </tr>
+  <tr>
+    <td colspan="2"><img src="./assets/brisa/brisa-routine-editor-tour.png" alt="Brisa guided tour inside the routine editor" /></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><sub>Guided tours explain each page and its editor, one step at a time</sub></td>
+  </tr>
+</table>
+
+<br/>
+
+<a href="https://github.com/masterCorehub/brisa">
+  <img src="https://img.shields.io/badge/View_on_GitHub-Brisa-111111?style=for-the-badge&logo=github&logoColor=FF453A" alt="View Brisa on GitHub" />
+</a>
+
+</div>
 
 ---
 
-## Formação
+## Education
 
-| | |
-| --- | --- |
-| **Ciência da Computação** · UNIJUÍ | 2023 – em andamento (6º semestre) |
-| **Técnico em Informática para Internet** · CTISM/UFSM | 2020 – 2023 |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Computer Science</h3>
+      <p><strong>UNIJUÍ</strong></p>
+      <p>Currently in the 5th semester.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Internet Computing Technician</h3>
+      <p><strong>CTISM</strong></p>
+      <p>Technical education completed between 2021 and 2023.</p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Current Focus
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Kotlin-Main%20Focus-111111?style=for-the-badge&logo=kotlin&logoColor=FF453A" alt="Kotlin main focus" />
+<img src="https://img.shields.io/badge/Swift-Learning-111111?style=for-the-badge&logo=swift&logoColor=FF453A" alt="Learning Swift" />
+<img src="https://img.shields.io/badge/PostgreSQL-Database-111111?style=for-the-badge&logo=postgresql&logoColor=FF453A" alt="PostgreSQL" />
+
+</div>
+
+<br/>
+
+- Deepening my knowledge of **Kotlin**
+- Learning **Swift**
+- Improving software architecture and development fundamentals
+- Practicing modern development workflows with **Git** and **Docker**
+- Preparing for **Internship** and **Junior Software Developer** opportunities
+
+---
+
+## GitHub Analytics
+
+## GitHub Analytics
+
+<div align="center">
+
+<img
+  height="180"
+  src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=alexandre-wayss&theme=github_dark"
+  alt="GitHub Stats"
+/>
+
+<img
+  height="180"
+  src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=alexandre-wayss&theme=github_dark"
+  alt="Top Languages"
+/>
+
+</div>
+
+<br/>
+
+
+
+---
+
+## Connect
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/alexandre-wayss-181330266/">
+  <img src="https://img.shields.io/badge/LinkedIn-Alexandre%20Wayss-111111?style=for-the-badge&logo=linkedin&logoColor=FF453A" alt="LinkedIn" />
+</a>
+
+<a href="https://github.com/alexandre-wayss">
+  <img src="https://img.shields.io/badge/GitHub-alexandre--wayss-111111?style=for-the-badge&logo=github&logoColor=FF453A" alt="GitHub" />
+</a>
+
+</div>
+
+<br/>
 
 ---
 
 <div align="center">
 
-**Vamos conversar?** Estou aberto a oportunidades de estágio em desenvolvimento.
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:0D1117,50:2A0909,100:FF453A" width="100%" alt="Footer" />
 
-<a href="https://alexandre-wayss.vercel.app"><img src="https://img.shields.io/badge/Veja%20meu-portf%C3%B3lio-111111?style=for-the-badge&logo=vercel&logoColor=FF453A" alt="Veja meu portfólio" /></a>
-<a href="https://www.linkedin.com/in/alexandre-wayss/"><img src="https://img.shields.io/badge/Fale%20comigo%20no-LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=FF453A" alt="Fale comigo no LinkedIn" /></a>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:0D1117,50:2A0909,100:FF453A" width="100%" alt="" />
+<sub>Designed with a clean, futuristic and minimal aesthetic.</sub>
 
 </div>
