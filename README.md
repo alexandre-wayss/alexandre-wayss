@@ -48,7 +48,6 @@ App nativo para Mac que mistura sons ambientes, um timer Pomodoro com tela de pa
 - Ruídos coloridos e tons binaurais **gerados em tempo real**, além de gravações reais de chuva, floresta e café
 - **Modos** que abrem os apps certos, reposicionam as janelas e escondem distrações em um clique
 - Integração com **Atalhos, Siri, Spotlight**, filtros de Foco, teclas de mídia e widgets de mesa
-- Tema monocromático **Mono** e **tours guiados** em Rotinas e Modos, que explicam cada página e o editor passo a passo
 - Testes de compartilhamento de mixes, agendamento de rotinas e síntese de som; distribuído em `.dmg`
 
 <sub>**Swift · SwiftUI · AVFoundation · App Intents · macOS**</sub> &nbsp;·&nbsp; [Código](https://github.com/masterCorehub/brisa) · [Baixar](https://github.com/masterCorehub/brisa/releases/latest)
