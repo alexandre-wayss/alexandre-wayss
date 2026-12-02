@@ -39,9 +39,9 @@ Dois apps nativos, um para macOS e outro para Android, que conversam direto pela
 
 <br/>
 
-### [Brisa](https://github.com/masterCorehub/brisa) — foco, descanso e sono no macOS
+### [Brisa](https://github.com/alexandre-wayss/brisa) — foco, descanso e sono no macOS
 
-<a href="https://github.com/masterCorehub/brisa"><img src="https://raw.githubusercontent.com/masterCorehub/brisa/HEAD/Brisa/Assets/screenshots/brisa-main.png" width="100%" alt="Tela principal do Brisa com a biblioteca de sons ambientes" /></a>
+<a href="https://github.com/alexandre-wayss/brisa"><img src="https://raw.githubusercontent.com/alexandre-wayss/brisa/HEAD/Brisa/Assets/screenshots/brisa-main.png" width="100%" alt="Tela principal do Brisa com a biblioteca de sons ambientes" /></a>
 
 App nativo para Mac que mistura sons ambientes, um timer Pomodoro com tela de pausa e rotinas automáticas, tudo controlável pela barra de menus. Roda localmente, sem conta, anúncios ou rastreamento.
 
@@ -51,7 +51,7 @@ App nativo para Mac que mistura sons ambientes, um timer Pomodoro com tela de pa
 - Tema monocromático **Mono** e **tours guiados** em Rotinas e Modos, que explicam cada página e o editor passo a passo
 - Testes de compartilhamento de mixes, agendamento de rotinas e síntese de som; distribuído em `.dmg`
 
-<sub>**Swift · SwiftUI · AVFoundation · App Intents · macOS**</sub> &nbsp;·&nbsp; [Código](https://github.com/masterCorehub/brisa) · [Baixar](https://github.com/masterCorehub/brisa/releases/latest)
+<sub>**Swift · SwiftUI · AVFoundation · App Intents · macOS**</sub> &nbsp;·&nbsp; [Código](https://github.com/alexandre-wayss/brisa) · [Baixar](https://github.com/alexandre-wayss/brisa/releases/latest)
 
 <br/>
 
